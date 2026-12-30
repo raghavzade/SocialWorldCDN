@@ -3,6 +3,8 @@
   "countryCode": "US",
   "currency": "USD",
   "currencySymbol": "$",
+  "Distance":"Miles",
+  "DistanceSymbol":"mi",
   "states": [
     {
       "name": "Alabama",
